@@ -1,0 +1,17 @@
+# Core LLM client
+openai>=1.30.0
+
+# LangGraph / LangChain
+langgraph>=1.0
+langchain>=1.0
+langchain-openai>=1.0
+
+# CrewAI
+crewai>=1.15
+crewai-tools>=1.15
+
+# Utilities
+pydantic>=2.0.0
+tiktoken>=0.7.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
