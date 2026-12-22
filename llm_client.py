@@ -37,7 +37,7 @@ def openrouter_kwargs() -> dict:
     return {
         "api_key": api_key,
         "base_url": OPENROUTER_BASE_URL,
-        "default_headers": {    }
+    }
 
 
 def get_client() -> OpenAI:
